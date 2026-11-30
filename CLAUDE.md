@@ -1,7 +1,8 @@
 # Site vitrine – Gayraud, Transformation digitale & conseil
 
 ## Contexte
-Site vitrine de la SASU de conseil de Cyrille Gayraud (société en cours d'immatriculation, oct. 2026).
+Site vitrine de la SASU de conseil de Cyrille Gayraud (GAYRAUD, SASU au capital de 5 000 €, immatriculée au RCS de Chambéry le 30/11/2026 : SIREN 133 422 147, SIRET 133 422 147 00016,
+APE 62.02A, TVA FR27 133 422 147 (calculée à partir du SIREN, à confirmer), siège 430 rue Émile Zola, 73490 La Ravoire).
 Objectifs : présenter les offres (cadrage de projet IT, chefferie de projet IT, usages de l'IA),
 le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous Google Agenda.
 
@@ -65,8 +66,8 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
 - Suivi : indexation redemandée le 04/11/2026 ; nom de site Google encore « gayraud.it » (mise à jour non garantie).
 
 ## Checklist légale (à rappeler avant toute mise en ligne officielle)
-- [ ] Mentions légales : ✅ dénomination GAYRAUD, ✅ contact ; reste capital, siège, RCS/SIREN, TVA intracom
-      (les champs « à compléter » sont surlignés dans `mentions-legales.html`).
+- [x] Mentions légales complètes (30/11/2026) : dénomination, capital, siège, RCS, SIRET, APE, TVA, directeur de publication, contact.
+      Pied de page des 8 pages : « GAYRAUD, SASU au capital de 5 000 € · RCS Chambéry 133 422 147 ».
 - [x] Politique de confidentialité RGPD (`confidentialite.html`) : données de réservation, base légale,
       conservation 3 ans après le dernier contact du prospect, prestataires (Google, OVHcloud, GitHub), cookies, droits.
       Dénomination GAYRAUD (SASU) renseignée.
@@ -77,7 +78,7 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
       `confidentialite.html#cookies` (NID, __Secure-ENID, SEARCH_SAMESITE). Ne jamais réintroduire d'iframe chargée d'office.
       Le choix est mémorisé en localStorage (`gayraud-agenda-accord`), retirable via le bouton « Ne plus afficher l'agenda
       automatiquement » sous l'iframe.
-- [ ] **RAPPEL à faire au client dès réception du Kbis : souscrire à Google Workspace en payant avec le compte bancaire
+- [ ] **RAPPEL (Kbis reçu le 30/11/2026) : souscrire à Google Workspace en payant avec le compte bancaire
       professionnel**, puis enchaîner toutes les actions Workspace : migration de l'email contact@gayraud.it,
       recréation de l'agenda de réservation, mise à jour du site (ci-dessous) et de la fiche Google Business Profile.
 - [ ] Après le Kbis : passage de l'agenda sur Google Workspace (contrat de sous-traitance RGPD) → mettre à jour
@@ -87,7 +88,6 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
 - [ ] Ne jamais publier les coordonnées personnelles du CV (téléphone, email perso).
 - [x] Mention RQTH dans les plaquettes : publique, validé par le client. Titre « Président » validé (SASU).
 - [ ] Vérifier l'accord des clients cités dans `parcours.html` (Share it, Make.org Foundation, CNP Assurances).
-- [ ] Mettre à jour les mentions légales dès réception du Kbis.
 
 ## Feuille de route
 1. ✅ Session 1 – Socle : structure, charte, header/footer, pages de base, workflow Pages.
@@ -98,7 +98,7 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
    FormSubmit abandonné (serveur indisponible, erreur 521). Si la clé est vidée, le formulaire est masqué automatiquement.
 4. 🟡 Session 4 – Légal & SEO : ✅ police auto-hébergée, ✅ consentement agenda, ✅ confidentialité,
    ✅ audit Lighthouse mobile du 28/10/2026 (100/100/100/100 sur les 5 pages ; corrigés ensuite : ordre des titres
-   sur Contact, logos en WebP). Non corrigeable : durée de cache de 10 min imposée par GitHub Pages. Reste : mentions légales (Kbis).
+   sur Contact, logos en WebP). Non corrigeable : durée de cache de 10 min imposée par GitHub Pages. Mentions légales complétées le 30/11/2026.
 5. ✅ Nom de domaine + email pro : gayraud.it en HTTPS (Enforce HTTPS actif), www redirigé, contact@gayraud.it intégré.
 
 ## Suivi des actions du client (au 30/10/2026)
