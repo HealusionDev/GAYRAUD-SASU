@@ -72,7 +72,7 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
 
 ## Checklist légale (à rappeler avant toute mise en ligne officielle)
 - [x] Mentions légales complètes (30/11/2026) : dénomination, capital, siège, RCS, SIRET, APE, TVA, directeur de publication, contact.
-      Pied de page des 8 pages : « GAYRAUD, SASU au capital de 5 000 € · RCS Chambéry 133 422 147 ».
+      Pied de page des 8 pages : « GAYRAUD · SASU au capital de 5 000 € · RCS Chambéry 133 422 147 ».
 - [x] Politique de confidentialité RGPD (`confidentialite.html`) : données de réservation, base légale,
       conservation 3 ans après le dernier contact du prospect, prestataires (Google, OVHcloud, GitHub), cookies, droits.
       Dénomination GAYRAUD (SASU) renseignée.
