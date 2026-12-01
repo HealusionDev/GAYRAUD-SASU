@@ -2,7 +2,8 @@
 
 ## Contexte
 Site vitrine de la SASU de conseil de Cyrille Gayraud (GAYRAUD, SASU au capital de 5 000 €, immatriculée au RCS de Chambéry le 30/11/2026 : SIREN 133 422 147, SIRET 133 422 147 00016,
-APE 62.02A, TVA FR27 133 422 147 (calculée à partir du SIREN, à confirmer), siège 430 rue Émile Zola, 73490 La Ravoire).
+APE 62.02A, TVA FR27 133 422 147 (calculée à partir du SIREN, à confirmer : « Pas de n° TVA valide » sur l'annuaire des
+entreprises au 01/12/2026, qui indique aussi une date de création au 01/02/2027), siège 430 rue Émile Zola, 73490 La Ravoire).
 Objectifs : présenter les offres (cadrage de projet IT, chefferie de projet IT, usages de l'IA),
 le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous Google Agenda.
 
@@ -63,7 +64,10 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
   dans le contenu visible (choix du client).
 - Pied de page : « © 2026 Gayraud » ; libellé du logo « Gayraud - accueil ».
 - La carte de visite (QR code) pointe vers https://gayraud.it : ne jamais changer l'URL racine.
-- Suivi : indexation redemandée le 04/11/2026 ; nom de site Google encore « gayraud.it » (mise à jour non garantie).
+- Suivi : indexation de l'accueil redemandée le 04/11/2026 puis le 01/12/2026 (après alignement de `og:site_name`) ;
+  nom de site Google encore « gayraud.it » (mise à jour non garantie).
+- Aperçus LinkedIn : le titre affiché vient de `og:title` (« Gayraud | Consultant IT… ») et le domaine de l'URL ;
+  `og:site_name` n'y apparaît pas. Le client tient à ce titre complet sur LinkedIn : ne pas raccourcir `og:title`.
 
 ## Checklist légale (à rappeler avant toute mise en ligne officielle)
 - [x] Mentions légales complètes (30/11/2026) : dénomination, capital, siège, RCS, SIRET, APE, TVA, directeur de publication, contact.
