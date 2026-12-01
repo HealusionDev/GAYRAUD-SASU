@@ -2,8 +2,9 @@
 
 ## Contexte
 Site vitrine de la SASU de conseil de Cyrille Gayraud (GAYRAUD, SASU au capital de 5 000 €, immatriculée au RCS de Chambéry le 30/11/2026 : SIREN 133 422 147, SIRET 133 422 147 00016,
-APE 62.02A, TVA FR27 133 422 147 (calculée à partir du SIREN, à confirmer : « Pas de n° TVA valide » sur l'annuaire des
-entreprises au 01/12/2026, qui indique aussi une date de création au 01/02/2027), siège 430 rue Émile Zola, 73490 La Ravoire).
+APE 62.02A, TVA : « en cours d'attribution » sur le site depuis le 01/12/2026 (« Pas de n° TVA valide » sur l'annuaire des
+entreprises, qui indique aussi une date de création au 01/02/2027). Numéro attendu FR27 133 422 147 (calculé à partir du SIREN) :
+une fois actif (vérifier sur VIES), le remettre dans `mentions-legales.html` et en `vatID` dans le JSON-LD de l'accueil), siège 430 rue Émile Zola, 73490 La Ravoire).
 Objectifs : présenter les offres (cadrage de projet IT, chefferie de projet IT, usages de l'IA),
 le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous Google Agenda.
 
