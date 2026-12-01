@@ -57,7 +57,7 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
   ne pas le citer ; formule des descriptions : « Missions en Savoie, Isère, Haute-Savoie, région Rhône-Alpes et Paris ».
 - Titres : format « … | Gayraud » (accueil : « Gayraud | Consultant IT et transformation digitale à Chambéry »).
   Préférer « transformation digitale » à « transformation numérique ».
-- `og:site_name` (toutes les pages) : « Gayraud - Consultant IT et transformation digitale à Chambéry ».
+- `og:site_name` (toutes les pages) : « Gayraud » (aligné le 01/12/2026 sur le nom du bloc `WebSite` pour aider Google à afficher « Gayraud » comme nom de site).
 - JSON-LD : activité « Gayraud - Transformation digitale & conseil » ; bloc `WebSite` (nom de site Google) name « Gayraud »,
   alternateName « Gayraud Consultant IT », « Gayraud Transformation Digitale », « Cyrille Gayraud ». Pas de nom de secours
   dans le contenu visible (choix du client).
