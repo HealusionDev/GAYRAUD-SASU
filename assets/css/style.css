@@ -345,7 +345,7 @@ ul { padding-left: 1.2em; }
 .booking-consent .card__icon { margin: 0 auto 1.25rem; }
 .booking-consent h2 { font-size: 1.4rem; }
 .booking-consent p { color: var(--c-text-muted); }
-.booking-consent a { color: var(--c-mauve); }
+.booking-consent a:not(.btn) { color: var(--c-mauve); }
 .booking-consent .btn { margin-top: 0.75rem; }
 
 /* ---------- Formulaire de contact ---------- */

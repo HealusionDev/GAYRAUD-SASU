@@ -10,7 +10,9 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
 
 - LinkedIn : https://www.linkedin.com/in/cyrillegayraud/
 - Malt : https://www.malt.fr/profile/cyrillegayraud
-- Réservation Google Agenda : https://calendar.app.google/3kwuX8YK9dvDhthw6
+- Réservation Google Agenda (compte Workspace cyrille@gayraud.it, depuis le 02/12/2026) : https://calendar.app.google/noSySWeaU9Rngw438
+  (ancien agenda Gmail : https://calendar.app.google/3kwuX8YK9dvDhthw6). Agenda intégré (iframe au clic) TEMPORAIREMENT remplacé
+  par un bouton « Choisir un créneau » en attendant l'adresse d'intégration `…/appointments/schedules/…?gv=true` de la nouvelle page.
 - Email professionnel : contact@gayraud.it (pied de page, contact, mentions légales, confidentialité, JSON-LD)
 - Nom de domaine : https://gayraud.it (registrar OVHcloud, site hébergé sur GitHub Pages)
 
