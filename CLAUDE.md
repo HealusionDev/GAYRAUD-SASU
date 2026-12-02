@@ -76,7 +76,7 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
 - [x] Mentions légales complètes (30/11/2026) : dénomination, capital, siège, RCS, SIRET, APE, TVA, directeur de publication, contact.
       Pied de page des 8 pages : « GAYRAUD · SASU au capital de 5 000 € · RCS Chambéry 133 422 147 ».
 - [x] Politique de confidentialité RGPD (`confidentialite.html`) : données de réservation, base légale,
-      conservation 3 ans après le dernier contact du prospect, prestataires (Google, OVHcloud, GitHub), cookies, droits.
+      conservation 3 ans après le dernier contact du prospect, prestataires (Google Workspace, Web3Forms, GitHub), cookies, droits.
       Dénomination GAYRAUD (SASU) renseignée.
 - [x] Police Mulish auto-hébergée : `assets/fonts/mulish-latin.woff` (variable 400–800, sous-ensemble latin,
       licence OFL dans `assets/fonts/OFL-Mulish.txt`), déclarée en `@font-face` dans `style.css`. Plus de Google Fonts.
@@ -89,8 +89,8 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
       professionnel**, puis enchaîner toutes les actions Workspace : migration de l'email contact@gayraud.it,
       recréation de l'agenda de réservation, mise à jour du site (ci-dessous) et de la fiche Google Business Profile.~~
 - [x] Agenda passé sur Google Workspace (02/12/2026) : URL d'intégration de `rendez-vous.html` et confidentialité mises à jour.
-- [ ] Si l'email contact@gayraud.it passe aussi sur Workspace : modification des MX chez OVH (seule exception à la règle
-      « ne pas toucher aux MX »), et remplacer OVHcloud par Google comme prestataire de messagerie dans la confidentialité.
+- [x] Email contact@gayraud.it passé sur Workspace (MX « 1 smtp.google.com. » chez OVH le 02/12/2026) ; confidentialité :
+      Google Workspace prestataire de messagerie, OVHcloud retiré. Reste côté client : SPF, DKIM, DMARC Google.
 - [ ] Ne jamais publier les coordonnées personnelles du CV (téléphone, email perso).
 - [x] Mention RQTH dans les plaquettes : publique, validé par le client. Titre « Président » validé (SASU).
 - [x] Clients cités dans `parcours.html` (Share it, Make.org Foundation, CNP Assurances) : pas de demande d'accord (décision du client
