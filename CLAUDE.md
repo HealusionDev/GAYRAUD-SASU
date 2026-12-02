@@ -85,16 +85,17 @@ le parcours, rediriger vers LinkedIn et Malt, permettre la prise de rendez-vous 
       `confidentialite.html#cookies` (NID, __Secure-ENID, SEARCH_SAMESITE). Ne jamais réintroduire d'iframe chargée d'office.
       Le choix est mémorisé en localStorage (`gayraud-agenda-accord`), retirable via le bouton « Ne plus afficher l'agenda
       automatiquement » sous l'iframe.
-- [ ] **RAPPEL (Kbis reçu le 30/11/2026) : souscrire à Google Workspace en payant avec le compte bancaire
+- [x] Google Workspace souscrit le 02/12/2026 (cyrille@gayraud.it, alias contact@gayraud.it). ~~RAPPEL (Kbis reçu le 30/11/2026) : souscrire à Google Workspace en payant avec le compte bancaire
       professionnel**, puis enchaîner toutes les actions Workspace : migration de l'email contact@gayraud.it,
-      recréation de l'agenda de réservation, mise à jour du site (ci-dessous) et de la fiche Google Business Profile.
+      recréation de l'agenda de réservation, mise à jour du site (ci-dessous) et de la fiche Google Business Profile.~~
 - [ ] Après le Kbis : passage de l'agenda sur Google Workspace (contrat de sous-traitance RGPD) → mettre à jour
       l'URL d'intégration dans `rendez-vous.html` et la section « Destinataires et prestataires » de la confidentialité.
       Si l'email contact@gayraud.it passe aussi sur Workspace : modification des MX chez OVH (seule exception à la règle
       « ne pas toucher aux MX »), et remplacer OVHcloud par Google comme prestataire de messagerie dans la confidentialité.
 - [ ] Ne jamais publier les coordonnées personnelles du CV (téléphone, email perso).
 - [x] Mention RQTH dans les plaquettes : publique, validé par le client. Titre « Président » validé (SASU).
-- [ ] Vérifier l'accord des clients cités dans `parcours.html` (Share it, Make.org Foundation, CNP Assurances).
+- [x] Clients cités dans `parcours.html` (Share it, Make.org Foundation, CNP Assurances) : pas de demande d'accord (décision du client
+      le 02/12/2026 : rien de confidentiel, mêmes clients déjà affichés sur LinkedIn et Malt).
 
 ## Feuille de route
 1. ✅ Session 1 – Socle : structure, charte, header/footer, pages de base, workflow Pages.
